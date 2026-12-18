@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ansh Patel - Portfolio</title>
+<style>
+* { margin:0; padding:0; box-sizing:border-box; font-family:'Segoe UI', Arial, sans-serif; }
+body { background:#0d0b1e; color:white; }
+a { text-decoration:none; }
+
+/* HERO */
+.hero { display:flex; justify-content:space-between; align-items:center; padding:60px 8%; flex-wrap:wrap; gap:20px; }
+.hero small { color:#a78bfa; font-weight:bold; letter-spacing:1px; }
+.hero h1 { font-size:48px; margin:8px 0; }
+.hero h1 span { color:#fbbf24; }
+.hero b { color:#c4b5fd; }
+.hero p { color:#9ca3af; margin:12px 0 20px; font-size:14px; max-width:450px; line-height:1.7; }
+.btn { display:inline-block; background:linear-gradient(100deg,#8b5cf6,#a855f7); color:white; padding:11px 22px; border-radius:8px; font-size:13px; font-weight:bold; }
+.btn2 { background:transparent; border:1px solid #8b5cf6; color:#c4b5fd; margin-left:10px; }
+.hero img { width:180px; height:180px; border-radius:50%; object-fit:cover; object-position:top; border:4px solid #a855f7; box-shadow:0 0 40px rgba(168,85,247,0.5); }
+
+/* SECTIONS */
+section { padding:60px 8%; text-align:center; }
+section h2 { font-size:28px; margin-bottom:12px; }
+section p.desc { color:#9ca3af; font-size:14px; max-width:600px; margin:0 auto 20px; line-height:1.8; }
+.tags span { display:inline-block; background:rgba(139,92,246,0.2); border:1px solid #8b5cf6; color:#c4b5fd; padding:6px 14px; border-radius:20px; font-size:12px; margin:4px; font-weight:600; }
+
+/* PROJECTS */
+.projects { display:flex; gap:20px; justify-content:center; flex-wrap:wrap; margin-top:20px; }
+.card { background:#17142f; border:1px solid #292e49; width:300px; padding:22px; border-radius:14px; text-align:left; }
+.card h3 { font-size:15px; margin-bottom:8px; color:white; }
+.card p { font-size:13px; color:#9ca3af; line-height:1.6; }
+.card b { font-size:12px; color:#c4b5fd; }
+.card a { color:#a78bfa; font-size:13px; font-weight:bold; display:block; margin-top:12px; }
+
+/* CONTACT */
+.contact-box { max-width:450px; margin:0 auto; }
+.contact-box input, .contact-box textarea { width:100%; padding:13px; margin-bottom:12px; border:1px solid #2d2a4a; border-radius:10px; outline:none; background:#17142f; color:white; }
+.contact-box button { width:100%; background:linear-gradient(100deg,#8b5cf6,#a855f7); color:white; border:none; padding:13px; border-radius:10px; font-weight:bold; cursor:pointer; }
+.links { margin-top:18px; font-size:13px; }
+.links a { color:#c4b5fd; margin:0 10px; font-weight:bold; }
+
+@media(max-width:600px){ .hero{ text-align:center; justify-content:center; } .hero h1{ font-size:36px; } .hero img{ width:150px; height:150px; } }
+</style>
+</head>
+<body>
+
+<div class="hero">
+  <div>
+    <small>Hello, I'm</small>
+    <h1>Ansh Patel 👋</h1>
+    <b>Web Developer | Designer | Learner</b>
+    <p>I build clean, modern and responsive websites using HTML, CSS & JavaScript. Currently learning and building real projects.</p>
+    <a href="#projects" class="btn">View My Work</a>
+    <a href="#contact" class="btn btn2">Contact Me</a>
+  </div>
+  <img src="photo.jpg" alt="Ansh Patel">
+</div>
+
+<section>
+  <h2>About Me</h2>
+  <p class="desc">I'm Ansh, a Web Development Intern at MainCrafts Technology. I love turning ideas into beautiful websites. My goal is to become a full-stack developer.</p>
+  <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>GitHub</span><span>Responsive Design</span></div>
+</section>
+
+<section id="projects">
+  <h2>My Projects</h2>
+  <div class="projects">
+    <div class="card"><h3>1. MainCrafts Website</h3><p>Modern landing page with dark purple theme. Made in Task-1.</p><p><b>Tech: HTML, CSS</b></p><a href="https://patelom95-cell.github.io/maincrafts-website/" target="_blank">Live Demo →</a></div>
+    <div class="card"><h3>2. Personal Portfolio</h3><p>This portfolio with dark theme and my photo.</p><p><b>Tech: HTML, CSS</b></p><a href="#">Live Demo →</a></div>
+    <div class="card"><h3>3. To-Do App</h3><p>Simple to-do app to add, delete and save tasks.</p><p><b>Tech: HTML, CSS, JS</b></p><a href="#">Live Demo →</a></div>
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Contact Me</h2>
+  <p class="desc">Have a project or internship opportunity? Let's talk!</p>
+  <div class="contact-box">
+    <input type="text" placeholder="Your Name">
+    <input type="email" placeholder="Your Email">
+    <textarea rows="4" placeholder="Your Message"></textarea>
+    <button>Send Message</button>
+  </div>
+  <div class="links"><a href="#">📧 Email</a><a href="https://github.com/patelom95-cell">💻 GitHub</a><a href="#">🔗 LinkedIn</a></div>
+</section>
+
+</body>
+</html>
