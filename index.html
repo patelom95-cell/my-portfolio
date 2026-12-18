@@ -5,85 +5,48 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Ansh Patel - Portfolio</title>
 <style>
-* { margin:0; padding:0; box-sizing:border-box; font-family:'Segoe UI', Arial, sans-serif; }
-body { background:#0d0b1e; color:white; }
-a { text-decoration:none; }
-
-/* HERO */
-.hero { display:flex; justify-content:space-between; align-items:center; padding:60px 8%; flex-wrap:wrap; gap:20px; }
-.hero small { color:#a78bfa; font-weight:bold; letter-spacing:1px; }
-.hero h1 { font-size:48px; margin:8px 0; }
-.hero h1 span { color:#fbbf24; }
-.hero b { color:#c4b5fd; }
-.hero p { color:#9ca3af; margin:12px 0 20px; font-size:14px; max-width:450px; line-height:1.7; }
-.btn { display:inline-block; background:linear-gradient(100deg,#8b5cf6,#a855f7); color:white; padding:11px 22px; border-radius:8px; font-size:13px; font-weight:bold; }
-.btn2 { background:transparent; border:1px solid #8b5cf6; color:#c4b5fd; margin-left:10px; }
-.hero img { width:180px; height:180px; border-radius:50%; object-fit:cover; object-position:top; border:4px solid #a855f7; box-shadow:0 0 40px rgba(168,85,247,0.5); }
-
-/* SECTIONS */
-section { padding:60px 8%; text-align:center; }
-section h2 { font-size:28px; margin-bottom:12px; }
-section p.desc { color:#9ca3af; font-size:14px; max-width:600px; margin:0 auto 20px; line-height:1.8; }
-.tags span { display:inline-block; background:rgba(139,92,246,0.2); border:1px solid #8b5cf6; color:#c4b5fd; padding:6px 14px; border-radius:20px; font-size:12px; margin:4px; font-weight:600; }
-
-/* PROJECTS */
-.projects { display:flex; gap:20px; justify-content:center; flex-wrap:wrap; margin-top:20px; }
-.card { background:#17142f; border:1px solid #292e49; width:300px; padding:22px; border-radius:14px; text-align:left; }
-.card h3 { font-size:15px; margin-bottom:8px; color:white; }
-.card p { font-size:13px; color:#9ca3af; line-height:1.6; }
-.card b { font-size:12px; color:#c4b5fd; }
-.card a { color:#a78bfa; font-size:13px; font-weight:bold; display:block; margin-top:12px; }
-
-/* CONTACT */
-.contact-box { max-width:450px; margin:0 auto; }
-.contact-box input, .contact-box textarea { width:100%; padding:13px; margin-bottom:12px; border:1px solid #2d2a4a; border-radius:10px; outline:none; background:#17142f; color:white; }
-.contact-box button { width:100%; background:linear-gradient(100deg,#8b5cf6,#a855f7); color:white; border:none; padding:13px; border-radius:10px; font-weight:bold; cursor:pointer; }
-.links { margin-top:18px; font-size:13px; }
-.links a { color:#c4b5fd; margin:0 10px; font-weight:bold; }
-
-@media(max-width:600px){ .hero{ text-align:center; justify-content:center; } .hero h1{ font-size:36px; } .hero img{ width:150px; height:150px; } }
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',Arial,sans-serif}
+body{background:#0b0b1e;color:white;scroll-behavior:smooth}
+a{text-decoration:none;color:white}
+nav{display:flex;justify-content:space-between;align-items:center;padding:18px 8%;position:sticky;top:0;background:#0b0b1e;z-index:100}
+nav b{font-size:22px} nav b span{color:#fbbf24}
+nav a{margin-left:20px;font-size:14px;transition:0.3s}
+nav a:hover{color:#fbbf24}
+.hero{display:flex;justify-content:space-between;align-items:center;padding:60px 8%;flex-wrap:wrap;gap:20px;animation:fadeIn 1s ease}
+@keyframes fadeIn{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:translateY(0)}}
+.hero small{color:#a78bfa;font-weight:bold;letter-spacing:1px}
+.hero h1{font-size:48px;margin:8px 0}
+.hero h1 span{color:#fbbf24}
+.hero p{color:#9ca3af;margin:12px 0 20px;max-width:450px;line-height:1.7}
+.btn{display:inline-block;background:linear-gradient(100deg,#0b5cf6,#a855f7);color:white;padding:11px 22px;border-radius:8px;font-weight:bold;transition:0.3s}
+.btn:hover{transform:scale(1.05);box-shadow:0 10px 25px rgba(168,85,247,.5)}
+.btn2{background:transparent;border:1px solid #a855f7;margin-left:10px}
+.hero img{width:190px;height:190px;border-radius:50%;object-fit:cover;object-position:top;border:4px solid #a855f7;transition:0.4s}
+.hero img:hover{transform:scale(1.08) rotate(2deg)}
+section{padding:60px 8%;text-align:center}
+section h2{font-size:28px;margin-bottom:12px}
+section p.desc{color:#9ca3af;max-width:600px;margin:0 auto 20px;line-height:1.6}
+.cards{display:flex;gap:20px;justify-content:center;flex-wrap:wrap}
+.card{background:rgba(139,92,246,.15);border:1px solid #8b5cf6;padding:20px;border-radius:14px;width:250px;transition:0.4s;animation:fadeIn 1s ease}
+.card:hover{transform:translateY(-10px);background:rgba(139,92,246,.35);box-shadow:0 15px 30px rgba(0,0,0,.4)}
+.card h3{margin-bottom:8px} .card p{color:#cbd5e1;font-size:14px;line-height:1.6}
+.skills span{display:inline-block;background:rgba(139,92,246,.2);border:1px solid #8b5cf6;padding:8px 16px;border-radius:20px;margin:6px;transition:0.3s}
+.skills span:hover{background:#8b5cf6;transform:scale(1.1)}
+form{max-width:450px;margin:0 auto;text-align:left}
+input,textarea{width:100%;padding:12px;margin:8px 0;border-radius:8px;border:1px solid #333;background:#1e1e3a;color:white;outline:none;transition:0.3s}
+input:focus,textarea:focus{border-color:#a855f7;box-shadow:0 0 0 2px rgba(168,85,247,.3)}
+footer{padding:20px;text-align:center;color:#9ca3af;border-top:1px solid #222}
 </style>
 </head>
 <body>
-
+<nav><b>Ansh <span>Patel</span></b><div><a href="#about">About</a><a href="#projects">Projects</a><a href="#contact">Contact</a></div></nav>
 <div class="hero">
-  <div>
-    <small>Hello, I'm</small>
-    <h1>Ansh Patel 👋</h1>
-    <b>Web Developer | Designer | Learner</b>
-    <p>I build clean, modern and responsive websites using HTML, CSS & JavaScript. Currently learning and building real projects.</p>
-    <a href="#projects" class="btn">View My Work</a>
-    <a href="#contact" class="btn btn2">Contact Me</a>
-  </div>
-  <img src="photo.jpg" alt="Ansh Patel">
+<div><small>WELCOME TO MY PORTFOLIO</small><h1>Hi, I'm <span>Ansh Patel</span></h1><b style="color:#c4b5fd">Web Developer | Learning HTML, CSS & JavaScript</b><p>I build clean, responsive and user-friendly websites. Currently learning Full Stack Web Development with Maincrafts Internship.</p><a class="btn" href="#projects">View My Work</a><a class="btn btn2" href="#contact">Contact Me</a></div>
+<img src="photo.jpg" alt="Ansh Patel">
 </div>
-
-<section>
-  <h2>About Me</h2>
-  <p class="desc">I'm Ansh, a Web Development Intern at MainCrafts Technology. I love turning ideas into beautiful websites. My goal is to become a full-stack developer.</p>
-  <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>GitHub</span><span>Responsive Design</span></div>
-</section>
-
-<section id="projects">
-  <h2>My Projects</h2>
-  <div class="projects">
-    <div class="card"><h3>1. MainCrafts Website</h3><p>Modern landing page with dark purple theme. Made in Task-1.</p><p><b>Tech: HTML, CSS</b></p><a href="https://patelom95-cell.github.io/maincrafts-website/" target="_blank">Live Demo →</a></div>
-    <div class="card"><h3>2. Personal Portfolio</h3><p>This portfolio with dark theme and my photo.</p><p><b>Tech: HTML, CSS</b></p><a href="#">Live Demo →</a></div>
-    <div class="card"><h3>3. To-Do App</h3><p>Simple to-do app to add, delete and save tasks.</p><p><b>Tech: HTML, CSS, JS</b></p><a href="#">Live Demo →</a></div>
-  </div>
-</section>
-
-<section id="contact">
-  <h2>Contact Me</h2>
-  <p class="desc">Have a project or internship opportunity? Let's talk!</p>
-  <div class="contact-box">
-    <input type="text" placeholder="Your Name">
-    <input type="email" placeholder="Your Email">
-    <textarea rows="4" placeholder="Your Message"></textarea>
-    <button>Send Message</button>
-  </div>
-  <div class="links"><a href="#">📧 Email</a><a href="https://github.com/patelom95-cell">💻 GitHub</a><a href="#">🔗 LinkedIn</a></div>
-</section>
-
+<section id="about"><h2>About Me</h2><p class="desc">I'm Ansh Patel from Rajpipla, Gujarat. I love creating websites and learning new technologies. My goal is to become a Full Stack Developer.</p><div class="skills"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>GitHub</span><span>VS Code</span></div></section>
+<section id="projects"><h2>My Projects</h2><p class="desc">Here are my Task-1 and Task-2 projects built during internship.</p><div class="cards"><div class="card"><h3>🌐 Portfolio Website</h3><p>Personal portfolio with About, Projects & Contact. Hosted on GitHub Pages.</p><br><a class="btn" href="#">Live Demo</a></div><div class="card"><h3>🏢 Maincrafts Website</h3><p>Multi-page business website clone with Hero, Services and Contact sections.</p><br><a class="btn" href="https://patelom95-cell.github.io/maincrafts-website/">Live Demo</a></div><div class="card"><h3>✅ To-Do App (Next)</h3><p>Coming in Task-3 - JavaScript based To-Do App with Add / Delete features.</p><br><a class="btn" href="#">Coming Soon</a></div></div></section>
+<section id="contact"><h2>Contact Me</h2><p class="desc">Have a project or internship opportunity? Send me a message!</p><form onsubmit="alert('Thank you! Your message has been sent.');return false;"><input type="text" placeholder="Your Name" required><input type="email" placeholder="Your Email" required><textarea rows="4" placeholder="Your Message" required></textarea><button class="btn" type="submit" style="border:none;width:100%;cursor:pointer">Send Message</button></form></section>
+<footer><p>© 2026 Ansh Patel | Made with ❤️ | GitHub: patelom95-cell</p></footer>
 </body>
 </html>
